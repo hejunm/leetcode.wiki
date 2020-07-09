@@ -5,7 +5,7 @@
 * [二分查找](https://github.com/hejunm/leetcode/wiki/%E4%BA%8C%E5%88%86%E6%9F%A5%E6%89%BE)
 * [广度优先搜索](https://github.com/hejunm/leetcode/wiki/BFS)
 * [深度优先搜索](https://github.com/hejunm/leetcode/wiki/%E6%B7%B1%E5%BA%A6%E4%BC%98%E5%85%88%E6%90%9C%E7%B4%A2)
-* [动态规划]()
+* [动态规划](https://github.com/hejunm/leetcode/wiki/Dynamic-Programming)
 * [回溯算法](https://github.com/hejunm/leetcode/wiki/%E5%9B%9E%E6%BA%AF%E7%AE%97%E6%B3%95)
 * [subSet](https://github.com/hejunm/leetcode/wiki/%E5%AD%90%E9%9B%86)
 * [Top 'K' Elements](https://github.com/hejunm/leetcode/wiki/Top-'K'-Elements)
