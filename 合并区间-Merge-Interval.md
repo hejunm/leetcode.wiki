@@ -17,12 +17,4 @@ class Interval {
 
 ## 解题方法 & 代码模板
 
-## 题目
-
-* [56.合并区间](./56.合并区间.java)
-* [57.Insert Interval (medium)](./57.Insert&#32;Interval&#32;(medium).java)
-* [986.区间列表的交集](./986.区间列表的交集.java)
-* [Conflicting Appointments (medium)](./Conflicting&#32;Appointments&#32;(medium).java)
-* [Employee Free Time (hard)](./Employee&#32;Free&#32;Time&#32;(hard).java)
-* [Maximum CPU Load (hard)](./Maximum&#32;CPU&#32;Load&#32;(hard).java)
-* [Minimum Meeting Rooms (hard)](./Minimum&#32;Meeting&#32;Rooms&#32;(hard).java)
+## [题目](https://github.com/hejunm/leetcode/tree/master/MergeInterval)
