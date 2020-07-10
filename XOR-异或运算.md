@@ -60,3 +60,5 @@ x=7: 0 0 0 0 0 1 1 1
 &   1 1 1 1 1 0 0 1
 =   0 0 0 0 0 0 0 1
 ```
+
+## [例题](https://github.com/hejunm/leetcode/tree/master/XOR%20%E5%BC%82%E6%88%96%E8%BF%90%E7%AE%97)
