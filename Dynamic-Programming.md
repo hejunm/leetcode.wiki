@@ -122,23 +122,7 @@ int coinChange(vector<int>& coins, int amount) {
 }
 ```
 
-## 题目
-
-* [0-1 Knapsack (medium)](./0-1&#32;Knapsack&#32;(medium).java)
-* [53.最大子序和](./53.最大子序和.java)
-* [300.最长上升子序列](./300.最长上升子序列.java)
-* [322.零钱兑换](./322.零钱兑换.java)
-* [416.分割等和子集](./416.分割等和子集.java)
-* [518.零钱兑换-ii](./518.零钱兑换-ii.java)
-
-* [leetcode 题目汇总](https://leetcode-cn.com/tag/dynamic-programming/)
-* [72.编辑距离](https://leetcode-cn.com/problems/edit-distance/)
-* [300.最长上升子序列](https://leetcode-cn.com/problems/longest-increasing-subsequence/)
-* [322.零钱兑换](https://leetcode-cn.com/problems/coin-change/)
-* [416.分割等和子集](https://leetcode-cn.com/problems/partition-equal-subset-sum/)
-* [509.斐波那契数0](https://leetcode-cn.com/problems/fibonacci-number/)
-* [518.零钱兑换II](https://leetcode-cn.com/problems/coin-change-2/)
-* [887.鸡蛋掉落](https://leetcode-cn.com/problems/super-egg-drop/)
+## [题目](https://github.com/hejunm/leetcode/tree/master/%E5%8A%A8%E6%80%81%E8%A7%84%E5%88%92)
 
 ## 参考资料
 
