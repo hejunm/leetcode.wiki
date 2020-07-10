@@ -22,15 +22,17 @@
 
 ## 散列表
 
-* 实现：哈希集合，哈希映射 (Set和Map 也可以使用平衡二叉搜索树实现)
-  * https://github.com/hejunm/leetcode/blob/master/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/hashMap.java/[HashMap]
-  * https://github.com/hejunm/leetcode/blob/master/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/hashSet.java/[HashSet]
-* 通过散列函数 将键映射到一个桶中。（桶：数组 | 链表）
-* 散列冲突解决方法：
+### 实现：哈希集合，哈希映射 (Set和Map)
+* 通过散列函数 将键映射到一个桶中。（桶：数组 | 树）
+* https://github.com/hejunm/leetcode/blob/master/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/hashMap.java/[HashMap]
+* https://github.com/hejunm/leetcode/blob/master/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/hashSet.java/[HashSet]
+
+### 散列冲突解决方法：
   * 拉链法：运用链表特性，操作简单。但需要额外的空间存储指针；
   * 线性探查法（开放定址法）：运用数组特性，不需要指针的存储空间，需解决扩容、缩容问题，操作稍微复杂些。
 
-* 内置哈希表的典型设计：
+### 内置哈希表的典型设计：
+
   * 键值可以是任何可哈希化的类型。并且属于可哈希类型的值将具有哈希码。此哈希码将用于映射函数以获取存储区索引。
   * 每个桶包含一个数组，用于在初始时将所有值存储在同一个桶中。
   * 如果在同一个桶中有太多的值，这些值将被保留在一个高度平衡的二叉树搜索树中。
