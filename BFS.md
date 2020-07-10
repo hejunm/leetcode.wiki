@@ -1,6 +1,5 @@
 ## 介绍
 
-* [解题思路](https://labuladong.gitbook.io/algo/di-ling-zhang-bi-du-xi-lie/bfs-kuang-jia)
 * 广度优先搜索， 借助queue，一层层的遍历图
 
 ## 解题方法 & 代码模板
